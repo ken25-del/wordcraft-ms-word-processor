@@ -1,0 +1,6 @@
+{
+  "name": "WordCraft MS Word Processor",
+  "description": "Lightweight MS Word-style processor supporting DOCX upload & save, PWA, English & Hindi fonts (Kruti Dev & Remington Gail typing with Unicode converter).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

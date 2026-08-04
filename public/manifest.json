@@ -1,0 +1,24 @@
+{
+  "short_name": "WordCraft",
+  "name": "WordCraft MS Word Processor",
+  "icons": [
+    {
+      "src": "pwa-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "pwa-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#2b579a",
+  "theme_color": "#2b579a",
+  "display": "standalone",
+  "orientation": "any",
+  "description": "Lightweight MS Word-style processor supporting DOCX upload, save, PWA, English & Hindi fonts (Kruti Dev & Remington Gail)."
+}
